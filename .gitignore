@@ -1,0 +1,7 @@
+*.session
+*.session-journal
+last_2fa_key.txt
+tg_config.json
+__pycache__/
+*.pyc
+*.save
